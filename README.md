@@ -26,7 +26,7 @@ Mình là sinh viên, muốn trở thành developer. Mình thích viết code, l
 ## Hoạt động trên GitHub
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/A32A47/YOUR_USERNAME" width="100%" alt="Biểu đồ commit" />
+  <img src="https://ghchart.rshah.org/A32A47/qtnug" width="100%" alt="Biểu đồ commit" />
 </p>
 
 <p align="center">

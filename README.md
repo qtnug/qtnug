@@ -30,7 +30,7 @@ Mình là sinh viên, muốn trở thành developer. Mình thích viết code, l
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&background=14070B&border=5C1224&ring=B03052&fire=E0526E&currStreakNum=F7E9EC&sideNums=F7E9EC&currStreakLabel=E8B4BE&sideLabels=E8B4BE&dates=A87680" alt="Chuỗi ngày đóng góp" />
+  <img src="https://streak-stats.demolab.com?user=qtnug&background=14070B&border=5C1224&ring=B03052&fire=E0526E&currStreakNum=F7E9EC&sideNums=F7E9EC&currStreakLabel=E8B4BE&sideLabels=E8B4BE&dates=A87680" alt="Chuỗi ngày đóng góp" />
 </p>
 
 <p align="center">

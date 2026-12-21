@@ -8,7 +8,7 @@
 
 ## Về mình
 
-Mình là sinh viên và muốn trở thành developer. Mình thích viết code, làm web, bot và các ứng dụng có AI.
+Mình là sinh viên, muốn trở thành developer. Mình thích viết code, làm web, bot và các ứng dụng có AI.
 
 ## Công nghệ
 
@@ -24,6 +24,10 @@ Mình là sinh viên và muốn trở thành developer. Mình thích viết code
 | **The Paper Trail** | Game phá án trên trình duyệt. |
 
 ## Hoạt động trên GitHub
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/A32A47/YOUR_USERNAME" width="100%" alt="Biểu đồ commit" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&background=14070B&border=5C1224&ring=B03052&fire=E0526E&currStreakNum=F7E9EC&sideNums=F7E9EC&currStreakLabel=E8B4BE&sideLabels=E8B4BE&dates=A87680" alt="Chuỗi ngày đóng góp" />
